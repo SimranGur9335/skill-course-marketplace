@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Dashboard - SkillCourse Marketplace</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-content">
+      <div class="logo">SkillCourse Marketplace</div>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="courses.html" class="nav-link">Courses</a></li>
+          <li><a href="dashboard.html" class="nav-link active">Dashboard</a></li>
+          <li><button id="logout-btn" class="nav-link btn-link">Logout</button></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="dashboard-page">
+    <div class="container">
+      <section class="dashboard-header">
+        <h2 id="dashboard-welcome">Welcome</h2>
+        <button id="browse-courses-btn" class="btn primary-btn">Browse More Courses</button>
+      </section>
+
+      <section class="enrolled-courses">
+        <h3>Your Enrolled Courses</h3>
+        <div id="enrolled-courses-list" class="courses-grid empty-state">
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <p>&copy; <span id="year"></span> SkillCourse Marketplace. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="#">About</a>
+        <a href="#">Help Center</a>
+        <a href="#">Terms</a>
+        <a href="#">Privacy</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+  <script src="js/auth.js"></script>
+  <script src="js/dashboard.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Payment Success - SkillCourse Marketplace</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-content">
+      <div class="logo">SkillCourse Marketplace</div>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="courses.html" class="nav-link">Courses</a></li>
+          <li><a href="dashboard.html" class="nav-link">Dashboard</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="success-page">
+    <div class="container success-container">
+      <div class="success-card">
+        <h2 id="success-message">
+          Payment Successful. You are now enrolled in the course.
+        </h2>
+        <p id="success-course-info"></p>
+        <button id="go-dashboard-btn" class="btn primary-btn">
+          Go to Dashboard
+        </button>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <p>&copy; <span id="year"></span> SkillCourse Marketplace. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="#">About</a>
+        <a href="#">Help Center</a>
+        <a href="#">Terms</a>
+        <a href="#">Privacy</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const course = JSON.parse(localStorage.getItem('selectedCourse') || 'null');
+    const infoEl = document.getElementById('success-course-info');
+    if (course && course.title) {
+      infoEl.textContent = `You have successfully enrolled in "${course.title}".`;
+    } else {
+      infoEl.textContent = '';
+    }
+    document.getElementById('go-dashboard-btn').addEventListener('click', function () {
+      window.location.href = 'dashboard.html';
+    });
+  </script>
+</body>
+</html>
+

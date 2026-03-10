@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>SkillCourse Marketplace - Home</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-content">
+      <div class="logo">SkillCourse Marketplace</div>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html" class="nav-link active">Home</a></li>
+          <li><a href="courses.html" class="nav-link">Courses</a></li>
+          <li><a href="login.html" class="nav-link">Login</a></li>
+          <li><a href="register.html" class="nav-link">Register</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-content">
+        <div class="hero-text">
+          <h1>Learn In-Demand Skills Online</h1>
+          <p>
+            Explore top courses in programming, AI, cloud, cybersecurity, design,
+            business, and more. Learn at your own pace with expert instructors.
+          </p>
+          <a href="courses.html" class="btn primary-btn">Explore Courses</a>
+        </div>
+        <div class="hero-visual">
+          <div class="hero-card">
+            <h3>Start Learning Today</h3>
+            <p>Join thousands of learners building their careers with online courses.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="featured-courses">
+      <div class="container">
+        <h2>Featured Courses</h2>
+        <div class="courses-grid">
+          <article class="course-card">
+            <h3>Full Stack Web Development</h3>
+            <p>Learn frontend and backend development with real-world projects.</p>
+            <div class="course-meta">
+              <span>Duration: 6 months</span>
+              <span>Rating: 4.7</span>
+            </div>
+            <div class="course-footer">
+              <span class="price">$149.99</span>
+              <a href="courses.html" class="btn outline-btn">View Details</a>
+            </div>
+          </article>
+
+          <article class="course-card">
+            <h3>Machine Learning with Python</h3>
+            <p>Build predictive models and learn key ML algorithms.</p>
+            <div class="course-meta">
+              <span>Duration: 10 weeks</span>
+              <span>Rating: 4.8</span>
+            </div>
+            <div class="course-footer">
+              <span class="price">$129.99</span>
+              <a href="courses.html" class="btn outline-btn">View Details</a>
+            </div>
+          </article>
+
+          <article class="course-card">
+            <h3>AWS Solutions Architect Basics</h3>
+            <p>Understand core AWS services and architecture best practices.</p>
+            <div class="course-meta">
+              <span>Duration: 8 weeks</span>
+              <span>Rating: 4.6</span>
+            </div>
+            <div class="course-footer">
+              <span class="price">$119.99</span>
+              <a href="courses.html" class="btn outline-btn">View Details</a>
+            </div>
+          </article>
+
+          <article class="course-card">
+            <h3>UI/UX Design Fundamentals</h3>
+            <p>Design beautiful and user-friendly digital products.</p>
+            <div class="course-meta">
+              <span>Duration: 6 weeks</span>
+              <span>Rating: 4.5</span>
+            </div>
+            <div class="course-footer">
+              <span class="price">$99.99</span>
+              <a href="courses.html" class="btn outline-btn">View Details</a>
+            </div>
+          </article>
+
+          <article class="course-card">
+            <h3>Cybersecurity Fundamentals</h3>
+            <p>Protect systems and networks from cyber threats.</p>
+            <div class="course-meta">
+              <span>Duration: 6 weeks</span>
+              <span>Rating: 4.4</span>
+            </div>
+            <div class="course-footer">
+              <span class="price">$109.99</span>
+              <a href="courses.html" class="btn outline-btn">View Details</a>
+            </div>
+          </article>
+
+          <article class="course-card">
+            <h3>Digital Marketing</h3>
+            <p>Grow brands with SEO, social media, and content marketing.</p>
+            <div class="course-meta">
+              <span>Duration: 5 weeks</span>
+              <span>Rating: 4.6</span>
+            </div>
+            <div class="course-footer">
+              <span class="price">$89.99</span>
+              <a href="courses.html" class="btn outline-btn">View Details</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <p>&copy; <span id="year"></span> SkillCourse Marketplace. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="#">About</a>
+        <a href="#">Help Center</a>
+        <a href="#">Terms</a>
+        <a href="#">Privacy</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
+
